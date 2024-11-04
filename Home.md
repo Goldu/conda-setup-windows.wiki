@@ -30,6 +30,8 @@ After installation, open a **Command Prompt** or **Anaconda Prompt** and run:
 conda --version
 
 If the installation was successful, you should see the version number displayed.
+
+
 ## 4. (Optional) Initialize Conda in Shells
 If you didn't add Conda to PATH, you can initialize it by running:conda init
 
