@@ -9,7 +9,7 @@ This guide will help you set up Conda on Windows, using either Anaconda or Minic
 - **Miniconda**: A smaller, lightweight version of Anaconda with only Conda and Python installed, allowing you to install packages as needed.
 
 Download either one from the official website:
-- [Anaconda](https://docs.anaconda.com/anaconda/install/windows/))
+- [Anaconda](https://docs.anaconda.com/anaconda/install/windows/)
 - [Miniconda](https://docs.conda.io/en/latest/miniconda.html#)
 
 Choose the installer for Windows, 64-bit or 32-bit, depending on your system.
@@ -28,3 +28,11 @@ After installation, open a **Command Prompt** or **Anaconda Prompt** and run:
 
 ```bash
 conda --version
+
+If the installation was successful, you should see the version number displayed.
+## 4. (Optional) Initialize Conda in Shells
+If you didn't add Conda to PATH, you can initialize it by running:conda init
+
+```bash
+conda init
+
